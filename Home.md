@@ -1,10 +1,10 @@
 ## Mockup
 ![CamperVan Mockup](https://github.com/user-attachments/assets/68165ca5-444f-45bb-9c8c-2e009fa4ec6a)
 
-## About Caravan Rest Area Aggregator  
+## About Campervan Aggregator  
 
 ## Overview
-Caravan Rest Area Aggregator is a platform designed to assist travelers and caravan owners in finding and booking the best rest and parking spots during their journey. This app offers real-time availability updates, detailed facility information, and an easy booking process to ensure a smooth and hassle-free travel experience.  
+Campervan Aggregator is a platform designed to assist travelers and caravan owners in finding and booking the best rest and parking spots during their journey. This app offers real-time availability updates, detailed facility information, and an easy booking process to ensure a smooth and hassle-free travel experience.  
 
 ## Key Features
 - Search & Explore : Discover various caravan rest areas with complete facility details.  
